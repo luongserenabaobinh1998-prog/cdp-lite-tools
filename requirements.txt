@@ -1,0 +1,2 @@
+# core is dependency-free; a real connection needs websocket-client
+websocket-client>=1.6 ; extra == "ws"
